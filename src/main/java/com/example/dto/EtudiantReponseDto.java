@@ -3,10 +3,16 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Data @AllArgsConstructor @NoArgsConstructor
+/**
+ * Objet envoyé en réponse au client.
+ * Ne contient pas le mot de passe pour des raisons de sécurité.
+ */
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
 public class EtudiantReponseDto {
     private Long id;
     private String nom;
     private String email;
-    private String nomFiliere;
+    private String nomFiliere; // On renvoie le nom plutôt que l'objet complet
 }
